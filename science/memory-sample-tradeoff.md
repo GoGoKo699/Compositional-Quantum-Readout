@@ -11,7 +11,7 @@ Suppose the learner may retain up to $`k`$ qubits from the first arrival until t
 Compare the training distribution with a source emitting the maximally mixed state on every arrival. For effect $`F`$ the ratio of its probability to its probability under the white pair is $`1+\eta^2t_F(s)`$, where
 
 ```math
-t_F(s)=\operatorname{tr}(F(P_s\otimes P_s))/\operatorname{tr}(F) .
+t_F(s)=\mathrm{tr}(F(P_s\otimes P_s))/\mathrm{tr}(F) .
 ```
 
 For $`s`$ uniform among nonzero directions,
@@ -25,13 +25,13 @@ Indeed, write the vector of a normalized pure effect as $`\sum_i\sqrt{\lambda_i}
 Under white training, preceding outcomes, settings and public labels are independent of $`A,B`$. Therefore, for each fixed nonzero prompt, its true direction is uniform by transitivity of the symplectic group. The average total variation added by one conditional pair experiment is at most $`\eta^2dD/[2(d^2-1)]`$. The hybrid with a white prefix and a true suffix gives the following bound after $`T`$ pairs.
 
 ```math
-\mathbb{E}_{A,B}\operatorname{TV}(\mathrm{record}_{A,B},\mathrm{record}_{\mathrm{white}})
+\mathbb{E}_{A,B}\mathrm{TV}(\mathrm{record}_{A,B},\mathrm{record}_{\mathrm{white}})
 \le \frac{T\eta^2dD}{2(d^2-1)}.
 ```
 
 This bound compares distributions of the entire record, including chosen settings. It allows the entire past classical record to control each next measurement. It also allows training prompts to be chosen from prior records independently of the dictionary except through those records.
 
-After white training and for each word and nonzero test prompt, the unseen product direction $`s=BAx`$ or $`ABx`$ is uniform nonzero. A fixed test measurement has an observable $`W`$ with $`-I\le W\le I`$. The test-sign success for a given direction is $`(1+d^{-1}\operatorname{tr}(WP_s))/2`$. Pauli Parseval gives $`\sum_s(d^{-1}\operatorname{tr}(WP_s))^2=d^{-1}\operatorname{tr}(W^2)\le 1`$. After averaging over directions and the independent white record the success is at most $`1/2+1/(2\sqrt{d^2-1})`$. Replacing the white training record by the true one raises success by at most its total variation distance. Consequently any constant asymptotic advantage in this single held-out sign test requires $`\Omega(2^{n-k}/\eta^2)`$ training pairs. In particular, measuring each arrival immediately costs $`\Omega(2^n)`$ pairs at full contrast, even with arbitrary classical adaptation and unlimited postprocessing. This lower bound addresses test accuracy directly. It does not assume that the learner outputs the dictionary. A persistent quantum register spanning several *different* training pairs is a broader model for $`k\gt 0`$.
+After white training and for each word and nonzero test prompt, the unseen product direction $`s=BAx`$ or $`ABx`$ is uniform nonzero. A fixed test measurement has an observable $`W`$ with $`-I\le W\le I`$. The test-sign success for a given direction is $`(1+d^{-1}\mathrm{tr}(WP_s))/2`$. Pauli Parseval gives $`\sum_s(d^{-1}\mathrm{tr}(WP_s))^2=d^{-1}\mathrm{tr}(W^2)\le 1`$. After averaging over directions and the independent white record the success is at most $`1/2+1/(2\sqrt{d^2-1})`$. Replacing the white training record by the true one raises success by at most its total variation distance. Consequently any constant asymptotic advantage in this single held-out sign test requires $`\Omega(2^{n-k}/\eta^2)`$ training pairs. In particular, measuring each arrival immediately costs $`\Omega(2^n)`$ pairs at full contrast, even with arbitrary classical adaptation and unlimited postprocessing. This lower bound addresses test accuracy directly. It does not assume that the learner outputs the dictionary. A persistent quantum register spanning several *different* training pairs is a broader model for $`k\gt 0`$.
 
 ## A tight restricted-memory law for nonadaptive full recovery
 
@@ -55,7 +55,7 @@ If eligible, the recorded outcomes determine the sign of $`P_u\otimes P_u`$. Rea
 
 ## Why modest accuracy on a held-out composition already carries quadratic information
 
-Assume a uniformly random nonzero test prompt $`x`$. The nonadaptive rate for full recovery also holds for reaching any constant sign advantage $`0\lt\gamma\lt 1/2`$ on one fixed unseen word. Its upper bound follows by recovery. To prove the prediction lower bound, put $`C=BA`$ for word $`ab`$. This product alone is uniform on $`\mathrm{Sp}(2n,2)`$. For a classical hypothesis $`h`$, write $`a_{h,x}(s)=d^{-1}\operatorname{tr}(W_{h,x}P_s)`$ for its test observable. By Parseval its squared coefficients sum to at most one. Define $`b_h(C)=\mathbb{E}_x a_{h,x}(Cx)`$. Whenever $`b_h(C)\ge\gamma`$, at least an $`\alpha=\gamma/(2-\gamma)`$ fraction of nonzero $`x`$ satisfy $`a_{h,x}(Cx)\ge\gamma/2`$. For each $`x`$, its list of directions whose coefficient exceeds or equals $`\gamma/2`$ has size at most $`\ell=\lfloor 4/\gamma^2\rfloor`$.
+Assume a uniformly random nonzero test prompt $`x`$. The nonadaptive rate for full recovery also holds for reaching any constant sign advantage $`0\lt\gamma\lt 1/2`$ on one fixed unseen word. Its upper bound follows by recovery. To prove the prediction lower bound, put $`C=BA`$ for word $`ab`$. This product alone is uniform on $`\mathrm{Sp}(2n,2)`$. For a classical hypothesis $`h`$, write $`a_{h,x}(s)=d^{-1}\mathrm{tr}(W_{h,x}P_s)`$ for its test observable. By Parseval its squared coefficients sum to at most one. Define $`b_h(C)=\mathbb{E}_x a_{h,x}(Cx)`$. Whenever $`b_h(C)\ge\gamma`$, at least an $`\alpha=\gamma/(2-\gamma)`$ fraction of nonzero $`x`$ satisfy $`a_{h,x}(Cx)\ge\gamma/2`$. For each $`x`$, its list of directions whose coefficient exceeds or equals $`\gamma/2`$ has size at most $`\ell=\lfloor 4/\gamma^2\rfloor`$.
 
 For fixed $`h`$, the probability over uniform $`C`$ of $`b_h(C)\ge\gamma`$ is at most $`2^{-\log_2 M+O_\gamma(n)}`$. To check this, draw $`r=2n-c`$ uniformly random linearly independent input vectors successively, where $`c`$ is a fixed integer large enough that $`2^{-c}\le\alpha/4`$. Conditional on any $`C`$ with $`b_h(C)\ge\gamma`$, each next vector lies in its good set with probability at least $`\alpha/2`$, since previous vectors span at most $`2^{r-1}`$ points. Conversely, for any fixed independent tuple, at most $`\ell^r 2^{2nc}`$ linear maps send every one of the tuple vectors into its respective list. This follows by extending the tuple to a full basis and allowing unrestricted images for the remaining $`c`$ vectors. Counting all linear maps gives an upper bound for symplectic maps. Comparing the two ways of sampling the tuple and $`C`$ proves the bound.
 
