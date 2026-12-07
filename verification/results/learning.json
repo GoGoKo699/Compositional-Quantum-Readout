@@ -1,0 +1,125 @@
+{
+  "seed": 20261207,
+  "direct_density_checks": [
+    {
+      "n": 1,
+      "max_Bell_probability_error": 1.1102230246251565e-16,
+      "white_one_copy_optimal_sign_success": 0.7886751345948129,
+      "white_one_copy_upper_bound": 0.7886751345948129,
+      "separable_effect_bound_attained": 0.3333333333333333
+    },
+    {
+      "n": 2,
+      "max_Bell_probability_error": 2.7755575615628914e-17,
+      "white_one_copy_optimal_sign_success": 0.6077350269189626,
+      "white_one_copy_upper_bound": 0.6290994448735805,
+      "separable_effect_bound_attained": 0.2
+    }
+  ],
+  "recovery_and_transfer": [
+    {
+      "n": 1,
+      "examples_a_b": [
+        25,
+        11
+      ],
+      "distinct_input_prompts_a_b": [
+        3,
+        3
+      ],
+      "tested_word_prompt_pairs": 6,
+      "order_sensitive_prompts": 0
+    },
+    {
+      "n": 2,
+      "examples_a_b": [
+        23,
+        27
+      ],
+      "distinct_input_prompts_a_b": [
+        12,
+        13
+      ],
+      "tested_word_prompt_pairs": 30,
+      "order_sensitive_prompts": 15
+    },
+    {
+      "n": 3,
+      "examples_a_b": [
+        44,
+        43
+      ],
+      "distinct_input_prompts_a_b": [
+        31,
+        29
+      ],
+      "tested_word_prompt_pairs": 126,
+      "order_sensitive_prompts": 63
+    },
+    {
+      "n": 4,
+      "examples_a_b": [
+        73,
+        72
+      ],
+      "distinct_input_prompts_a_b": [
+        65,
+        61
+      ],
+      "tested_word_prompt_pairs": 510,
+      "order_sensitive_prompts": 255
+    },
+    {
+      "n": 5,
+      "examples_a_b": [
+        112,
+        112
+      ],
+      "distinct_input_prompts_a_b": [
+        108,
+        106
+      ],
+      "tested_word_prompt_pairs": 600,
+      "order_sensitive_prompts": 299
+    },
+    {
+      "n": 6,
+      "examples_a_b": [
+        158,
+        157
+      ],
+      "distinct_input_prompts_a_b": [
+        154,
+        154
+      ],
+      "tested_word_prompt_pairs": 600,
+      "order_sensitive_prompts": 300
+    },
+    {
+      "n": 7,
+      "examples_a_b": [
+        213,
+        211
+      ],
+      "distinct_input_prompts_a_b": [
+        210,
+        208
+      ],
+      "tested_word_prompt_pairs": 600,
+      "order_sensitive_prompts": 300
+    },
+    {
+      "n": 8,
+      "examples_a_b": [
+        275,
+        274
+      ],
+      "distinct_input_prompts_a_b": [
+        275,
+        273
+      ],
+      "tested_word_prompt_pairs": 600,
+      "order_sensitive_prompts": 300
+    }
+  ]
+}

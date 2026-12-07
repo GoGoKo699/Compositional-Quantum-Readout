@@ -1,0 +1,22 @@
+# Compositional Quantum Readout
+
+How does learning a composed measurement differ from multiplying numerical matrices?
+Read README.md and science/README.md. Training consists of physical output registers from single gates. The learned object is classical. A held-out trial includes one quantum specimen carrying a fresh bit.
+
+How do Bell outcomes identify two unknown Clifford actions?
+science/axis-learning.md gives the correlated-pair source, transpose signs, affine constraints, pooled reconstruction and ideal-visibility recovery guarantee.
+
+How does coherent storage trade against training pairs?
+science/memory-sample-tradeoff.md gives the k-qubit model, adaptive and nonadaptive bounds, fixed-advantage canonical-sign scoring and the visibility dependence. Preserve its distinction between choosing settings and within-pair feedforward.
+
+Can the receiver read the bit written before the gates?
+science/signed-composition.md gives the Pauli-frame ambiguity, signed calibration, the adaptive immediate-measurement bound and the test-time measurement.
+
+What does the order of the gates cost?
+science/order-calibration.md gives the exact single-order budget law, the invariant-subspace criterion for both orders, the one-qubit example and a family with an asymptotic gap.
+
+Where should a new reader begin?
+learning/bridge.md develops one qubit from Daniel Gottesman's Heisenberg representation. learning/milestones.md links the thirty study questions to their prerequisites and proofs. references/README.md distinguishes background results from the research claims.
+
+How can I reproduce the finite results?
+verification/README.md gives dependencies, exact commands, expected outcomes and the limits of finite verification. See the proofs for the asymptotic claims.
