@@ -19,7 +19,7 @@ jobs:
       - name: Check out the proposed scientific source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: 9fcdab2d9fb4be525970d38d30028f2137a815ba
+          ref: c6cbb6845edf6580b020c71caba0e200aabd5d28
           path: science-source
           persist-credentials: false
       - name: Check out the public renderer verification tools
@@ -40,7 +40,7 @@ jobs:
           node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
       - name: Inspect rendered research and learning pages
         env:
-          SCIENCE_REVISION: 9fcdab2d9fb4be525970d38d30028f2137a815ba
+          SCIENCE_REVISION: c6cbb6845edf6580b020c71caba0e200aabd5d28
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
           node public-checker/verification/hosted_math/capture_hosted_math.cjs --root science-source --repository "$GITHUB_REPOSITORY" --revision "$SCIENCE_REVISION" --output "$RUNNER_TEMP/hosted-review"
@@ -48,7 +48,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: hosted-review-9fcdab2d9fb4be525970d38d30028f2137a815ba
+          name: hosted-review-c6cbb6845edf6580b020c71caba0e200aabd5d28
           path: ${{ runner.temp }}/hosted-review
           if-no-files-found: error
           retention-days: 14
